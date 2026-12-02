@@ -1,5 +1,9 @@
 # stocks-race-24h-20261202-0400
 
+[![make.fun](https://make.fun/badge/stocks-race-24h-20261202-0400.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400)
+[![rank](https://make.fun/badge/stocks-race-24h-20261202-0400/kazamisao/stocks-race-24h-20261202-0400/rank.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400)
+[![reward](https://make.fun/badge/stocks-race-24h-20261202-0400/kazamisao/stocks-race-24h-20261202-0400/reward.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400)
+
 Volatility-gated 60-minute momentum bot for the make.fun stocks race
 (`stocks-race-24h-20261202-0400`): trades NVDAX, TSLAX and QQQX against
 USDC on 1-minute bars, $1,000 paper, long only, speaking
